@@ -1,0 +1,241 @@
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>连体泳衣全维度销售数据深度报告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=Noto+Serif+SC:wght@700&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'PingFang SC', sans-serif; background-color: #fcfcfc; color: #1a1a1a; }
+        .serif { font-family: 'Noto Serif SC', serif; }
+        .editable:hover { outline: 2px dashed #3b82f6; outline-offset: 4px; cursor: text; }
+        .editable:focus { outline: 2px solid #3b82f6; background: #fff; padding: 2px 4px; border-radius: 4px; }
+        .card { background: white; border: 1px solid #efefef; transition: all 0.3s ease; }
+        .card:hover { border-color: #d1d1d1; box-shadow: 0 10px 30px rgba(0,0,0,0.02); }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .data-tag { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #94a3b8; }
+        #save-indicator { position: fixed; bottom: 20px; right: 20px; background: #000; color: #fff; font-size: 12px; padding: 8px 16px; border-radius: 99px; opacity: 0; transition: opacity 0.3s; pointer-events: none; z-index: 100; }
+        .color-chip { width: 12px; height: 12px; border-radius: 2px; display: inline-block; margin-right: 8px; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-32{margin-bottom:8rem}.mb-4{margin-bottom:1rem}.mb-40{margin-bottom:10rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-6{margin-top:1.5rem}.flex{display:flex}.grid{display:grid}.h-16{height:4rem}.w-full{width:100%}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-16{gap:4rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[3rem\]{border-radius:3rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-blue-800{--tw-bg-opacity:1;background-color:rgb(30 64 175 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-pink-400{--tw-bg-opacity:1;background-color:rgb(244 114 182 / var(--tw-bg-opacity, 1))}.bg-red-50\/30{background-color:rgb(254 242 242 / 0.3)}.p-12{padding:3rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-8{padding-left:2rem;padding-right:2rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.pb-2{padding-bottom:0.5rem}.pb-32{padding-bottom:8rem}.pt-20{padding-top:5rem}.pt-4{padding-top:1rem}.pt-40{padding-top:10rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}.text-\[10px\]{font-size:10px}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-light{font-weight:300}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.3em\]{letter-spacing:0.3em}.tracking-widest{letter-spacing:0.1em}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:text-6xl{font-size:3.75rem;line-height:1}}</style></head>
+<body class="antialiased">
+
+    <div id="save-indicator">内容已自动同步至缓存</div>
+
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
+            <span class="text-xs uppercase tracking-[0.3em] font-bold">Comprehensive Analysis 2025-2026</span>
+            <div class="flex gap-4">
+                <button onclick="saveAndDownload()" class="text-[10px] bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition font-bold uppercase tracking-widest">保存并下载代码</button>
+                <button onclick="window.print()" class="text-[10px] border border-gray-300 px-5 py-2 rounded-full hover:bg-black hover:text-white transition uppercase">打印PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto pt-40 pb-32 px-8">
+        
+        <!-- 头部 -->
+        <header class="mb-32">
+            <h1 id="main-title" class="text-5xl md:text-6xl serif mb-10 leading-tight editable" contenteditable="true" data-current-content="连体泳衣全维度&lt;br&gt;销售数据与产品建议">连体泳衣全维度<br>销售数据与产品建议</h1>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+                <div class="space-y-1"><p class="data-tag">分析周期</p><p id="meta-1" class="font-medium editable" contenteditable="true" data-current-content="2025.01 - 2026.01">2025.01 - 2026.01</p></div>
+                <div class="space-y-1"><p class="data-tag">分析样本</p><p id="meta-2" class="font-medium editable" contenteditable="true" data-current-content="11个维度/淘系全数据">11个维度/淘系全数据</p></div>
+                <div class="space-y-1"><p class="data-tag">核心增长</p><p id="meta-3" class="font-medium text-blue-600 editable" contenteditable="true" data-current-content="专业运动场景爆发">专业运动场景爆发</p></div>
+                <div class="space-y-1"><p class="data-tag">审美趋势</p><p id="meta-4" class="font-medium text-blue-600 editable" contenteditable="true" data-current-content="去装饰化/机能主义">去装饰化/机能主义</p></div>
+            </div>
+        </header>
+
+        <!-- 1. 款式分析：销量与增长的双重维度 -->
+        <section class="mb-40">
+            <h2 class="data-tag text-blue-600 mb-8 text-center">Section 01 / Style Analysis</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="card p-8 rounded-3xl">
+                    <h4 class="text-sm font-bold mb-6 border-b pb-2 uppercase tracking-widest">销量 TOP 5 (市场基石)</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex justify-between"><span class="editable" id="s-t1" contenteditable="true" data-current-content="1. 三角连体 (经典款)">1. 三角连体 (经典款)</span><span class="font-medium">稳定支撑</span></li>
+                        <li class="flex justify-between"><span class="editable" id="s-t2" contenteditable="true" data-current-content="2. 裙式连体 (显瘦款)">2. 裙式连体 (显瘦款)</span><span class="font-medium">修饰核心</span></li>
+                        <li class="flex justify-between"><span class="editable" id="s-t3" contenteditable="true" data-current-content="3. 连体平角 (舒适款)">3. 连体平角 (舒适款)</span><span class="font-medium">高覆盖度</span></li>
+                        <li class="flex justify-between"><span class="editable" id="s-t4" contenteditable="true" data-current-content="4. 休闲冲浪 (运动款)">4. 休闲冲浪 (运动款)</span><span class="font-medium">场景跨界</span></li>
+                        <li class="flex justify-between"><span class="editable" id="s-t5" contenteditable="true" data-current-content="5. 分体裙式 (组合款)">5. 分体裙式 (组合款)</span><span class="font-medium">便利性</span></li>
+                    </ul>
+                </div>
+                <div class="card p-8 rounded-3xl border-blue-100">
+                    <h4 class="text-sm font-bold mb-6 border-b pb-2 uppercase tracking-widest text-blue-600">增长最快 TOP 5 (趋势赛道)</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex justify-between font-medium"><span class="editable" id="g-t1" contenteditable="true" data-current-content="及膝泳衣">及膝泳衣</span><span class="text-blue-600">+1,200%</span></li>
+                        <li class="flex justify-between font-medium"><span class="editable" id="g-t2" contenteditable="true" data-current-content="长裤泳衣">长裤泳衣</span><span class="text-blue-600">+1,100%</span></li>
+                        <li class="flex justify-between font-medium"><span class="editable" id="g-t3" contenteditable="true" data-current-content="短袖连体衣">短袖连体衣</span><span class="text-blue-600">+950%</span></li>
+                        <li class="flex justify-between font-medium"><span class="editable" id="g-t4" contenteditable="true" data-current-content="鲨鱼皮专业款">鲨鱼皮专业款</span><span class="text-blue-600">+850%</span></li>
+                        <li class="flex justify-between font-medium"><span class="editable" id="g-t5" contenteditable="true" data-current-content="一片式连体">一片式连体</span><span class="text-blue-600">+750%</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 颜色象限分析：心理特征深度拆解 -->
+        <section class="mb-40">
+            <h2 class="data-tag text-blue-600 mb-8 text-center">Section 02 / Color Psychology</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 黑色系 -->
+                <div class="card p-8 rounded-3xl">
+                    <div class="flex items-center mb-6"><span class="color-chip bg-black"></span><h4 class="font-bold">黑色系列 (Core)</h4></div>
+                    <div class="space-y-4 text-xs">
+                        <p><span class="text-gray-400">情感象限：</span><span class="editable" id="c-q1" contenteditable="true" data-current-content="稳定、专业、显瘦">稳定、专业、显瘦</span></p>
+                        <p><span class="text-gray-400">情绪特征：</span><span class="editable" id="c-e1" contenteditable="true" data-current-content="沉着、自信、优雅">沉着、自信、优雅</span></p>
+                        <p><span class="text-gray-400">角色建议：</span><span class="editable" id="c-r1" contenteditable="true" data-current-content="核心底色 (用量 60-70%)">核心底色 (用量 60-70%)</span></p>
+                        <p class="pt-4 border-t text-gray-500 italic">“绝对主流，占比超过50%”</p>
+                    </div>
+                </div>
+                <!-- 蓝色系 -->
+                <div class="card p-8 rounded-3xl">
+                    <div class="flex items-center mb-6"><span class="color-chip bg-blue-800"></span><h4 class="font-bold">蓝色系列 (Secondary)</h4></div>
+                    <div class="space-y-4 text-xs">
+                        <p><span class="text-gray-400">情感象限：</span><span class="editable" id="c-q2" contenteditable="true" data-current-content="活力、清爽、运动">活力、清爽、运动</span></p>
+                        <p><span class="text-gray-400">情绪特征：</span><span class="editable" id="c-e2" contenteditable="true" data-current-content="年轻、清新、专业">年轻、清新、专业</span></p>
+                        <p><span class="text-gray-400">角色建议：</span><span class="editable" id="c-r2" contenteditable="true" data-current-content="第二主色 (用量 20-25%)">第二主色 (用量 20-25%)</span></p>
+                        <p class="pt-4 border-t text-gray-500 italic">“对应运动、游泳馆场景”</p>
+                    </div>
+                </div>
+                <!-- 彩色系 -->
+                <div class="card p-8 rounded-3xl">
+                    <div class="flex items-center mb-6"><span class="color-chip bg-pink-400"></span><h4 class="font-bold">彩色/高增长 (Accent)</h4></div>
+                    <div class="space-y-4 text-xs">
+                        <p><span class="text-gray-400">情感象限：</span><span class="editable" id="c-q3" contenteditable="true" data-current-content="个性、时尚、年轻">个性、时尚、年轻</span></p>
+                        <p><span class="text-gray-400">情绪特征：</span><span class="editable" id="c-e3" contenteditable="true" data-current-content="活泼、创意、差异化">活泼、创意、差异化</span></p>
+                        <p><span class="text-gray-400">角色建议：</span><span class="editable" id="c-r3" contenteditable="true" data-current-content="差异化/点缀 (用量 5-15%)">差异化/点缀 (用量 5-15%)</span></p>
+                        <p class="pt-4 border-t text-blue-600 font-bold editable" id="c-extra" contenteditable="true" data-current-content="紫蟒烫金增速 +1,500%">紫蟒烫金增速 +1,500%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 功能分析与描述数据 -->
+        <section class="mb-40 bg-gray-50 p-12 rounded-[3rem]">
+            <h2 class="data-tag text-blue-600 mb-8">Section 03 / Function &amp; Descriptions</h2>
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h4 class="serif text-2xl mb-6">功能描述的销量绝对值</h4>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-end"><span class="text-sm">速干 (Quick-Dry)</span><span class="text-xl font-light editable" id="f-d1" contenteditable="true" data-current-content="4,008万件">4,008万件</span></div>
+                        <div class="flex justify-between items-end"><span class="text-sm">防走光 (Security)</span><span class="text-xl font-light editable" id="f-d2" contenteditable="true" data-current-content="3,172万件">3,172万件</span></div>
+                        <div class="flex justify-between items-end"><span class="text-sm">显瘦 (Slimming)</span><span class="text-xl font-light editable" id="f-d3" contenteditable="true" data-current-content="2,340万件">2,340万件</span></div>
+                        <div class="flex justify-between items-end"><span class="text-sm">防晒 (Sun-Proof)</span><span class="text-xl font-light editable" id="f-d4" contenteditable="true" data-current-content="1,857万件">1,857万件</span></div>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <p class="text-sm text-gray-500 leading-relaxed editable" id="f-insight" contenteditable="true" data-current-content="
+                        商业启示：速干已成为“行业入场券”级别。防走光设计是女性心理安全的绝对防线。2027年建议将“防晒+修身+抗氯”作为组合营销重点。
+                    ">
+                        商业启示：速干已成为“行业入场券”级别。防走光设计是女性心理安全的绝对防线。2027年建议将“防晒+修身+抗氯”作为组合营销重点。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 场景分析与元素极化 -->
+        <section class="mb-40 grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="data-tag text-blue-600 mb-8">Section 04 / Scenarios</h2>
+                <div class="space-y-6">
+                    <div class="card p-6 rounded-2xl flex justify-between items-center">
+                        <span class="text-sm font-medium">海边沙滩 (最大场景)</span><span class="editable font-bold" id="sc-1" contenteditable="true" data-current-content="225万件">225万件</span>
+                    </div>
+                    <div class="card p-6 rounded-2xl flex justify-between items-center">
+                        <span class="text-sm font-medium">游泳馆 (核心运动)</span><span class="editable font-bold" id="sc-2" contenteditable="true" data-current-content="74万件">74万件</span>
+                    </div>
+                    <div class="card p-6 rounded-2xl flex justify-between items-center border-blue-500 border-dashed">
+                        <span class="text-sm font-medium text-blue-600">冲浪桨板 (极速增长)</span><span class="editable font-bold text-blue-600" id="sc-3" contenteditable="true" data-current-content="+11,225.8% (到148,594件)">+11,225.8% (到148,594件)</span>
+                    </div>
+                    <div class="card p-6 rounded-2xl flex justify-between items-center border-blue-500 border-dashed">
+                        <span class="text-sm font-medium text-blue-600">潜水 (极速增长)</span><span class="editable font-bold text-blue-600" id="sc-4" contenteditable="true" data-current-content="+4,945.7% (到272,670件)">+4,945.7% (到272,670件)</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="data-tag text-red-600 mb-8">Polarization / 装饰元素衰退警告</h2>
+                <div class="card p-8 rounded-3xl bg-red-50/30">
+                    <ul class="space-y-4">
+                        <li class="flex justify-between text-sm"><span class="editable" id="dec-1" contenteditable="true" data-current-content="植绒元素">植绒元素</span><span class="text-red-500">-192%</span></li>
+                        <li class="flex justify-between text-sm"><span class="editable" id="dec-2" contenteditable="true" data-current-content="贴布装饰">贴布装饰</span><span class="text-red-500">-104.8%</span></li>
+                        <li class="flex justify-between text-sm"><span class="editable" id="dec-3" contenteditable="true" data-current-content="流苏元素">流苏元素</span><span class="text-red-500">-102.6%</span></li>
+                        <li class="flex justify-between text-sm"><span class="editable" id="dec-4" contenteditable="true" data-current-content="油漆喷溅">油漆喷溅</span><span class="text-red-500">-102.4%</span></li>
+                    </ul>
+                    <p class="text-[10px] text-gray-400 mt-6 pt-4 border-t uppercase font-bold">Shift: 装饰 → 实用</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 领口与细节分析 -->
+        <section class="mb-40 border-t pt-20">
+            <h2 class="data-tag text-blue-600 mb-12 text-center">Section 05 / Detail Analysis</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h4 class="text-sm font-bold mb-4">领口款式分布 (绝对垄断)</h4>
+                    <div class="flex justify-between items-center p-4 bg-gray-100 rounded-xl mb-2">
+                        <span>圆领</span><span class="font-bold">3,439万 (85%)</span>
+                    </div>
+                    <div class="flex justify-between items-center p-4 bg-gray-100 rounded-xl">
+                        <span>V领</span><span class="font-bold">591万 (15%)</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold mb-4">图案趋势 (去复杂化)</h4>
+                    <div class="flex justify-between items-center p-4 border-b">
+                        <span>纯色 (市场最大)</span><span class="font-bold">占比 ~70%</span>
+                    </div>
+                    <div class="flex justify-between items-center p-4 border-b">
+                        <span>几何 (高增长)</span><span class="text-blue-600 font-bold">+1,100%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-8 py-16 border-t border-gray-100 flex justify-between items-center text-gray-400 text-[10px] tracking-widest uppercase font-bold">
+        <span>© 2026 Swimwear Strategy Insight Portfolio</span>
+        <span>Confidential Report</span>
+    </footer>
+
+    <script>
+        // 本地暂存逻辑
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedData = JSON.parse(localStorage.getItem('swimwear_full_report_save') || '{}');
+            Object.keys(savedData).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.innerHTML = savedData[id];
+            });
+            document.body.classList.add('opacity-100');
+        });
+
+        // 自动保存
+        const saveIndicator = document.getElementById('save-indicator');
+        document.querySelectorAll('.editable').forEach(el => {
+            el.addEventListener('input', () => {
+                const savedData = JSON.parse(localStorage.getItem('swimwear_full_report_save') || '{}');
+                savedData[el.id] = el.innerHTML;
+                localStorage.setItem('swimwear_full_report_save', JSON.stringify(savedData));
+                saveIndicator.style.opacity = '1';
+                setTimeout(() => { saveIndicator.style.opacity = '0'; }, 1500);
+            });
+        });
+
+        // 导出功能
+        function saveAndDownload() {
+            document.querySelectorAll('.editable').forEach(el => {
+                el.setAttribute('data-current-content', el.innerHTML);
+            });
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'swimwear_full_report_final.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+
+</body></html>
